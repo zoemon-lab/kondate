@@ -1,0 +1,27 @@
+{
+  "name": "コンダテ｜献立と6つの基礎食品群",
+  "short_name": "コンダテ",
+  "description": "主食・主菜・副菜・汁物・飲み物/デザートの料理（約40品）や食品（約120品）を選んで、1食分または1日分（朝・昼・夕・間食）の献立をつくります。分量（g）は自由に変更でき、自分の料理も材料から登録できます。6つの基礎食品群ごとの量を中学生",
+  "id": "/kondate/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
